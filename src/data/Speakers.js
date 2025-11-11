@@ -15,7 +15,7 @@ export const speakers = [
       company: "G3women",
       image: aminaL,
       bio: "Amina Lawal is a Software & DevOps Engineer, Google Women Techmaker Ambassador, and social impact advocate dedicated to leveraging technology for social good. She's the founder of G3women, empowering ambitious women to reach their full potential.",
-      topic: "Breaking Barriers in Tech – No Permission Needed",
+      topic: "Guide to Serverless Computing with Google Cloud Platform",
       day: "IWD 2025 Kano",
       social: {
           twitter: "https://x.com/amiynarh",

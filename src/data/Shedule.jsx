@@ -33,7 +33,7 @@ export const scheduleItems = [
     time: "11:40 AM",
     title: "Technical Keynote - Guide to Serverless Computing",
     track: "technical",
-    description: "Guide to Serverless Computing with Google Cloud Platform - Rasheedat Atinuke Jamiu (DevOps Engineer).",
+    description: "Guide to Serverless Computing with Google Cloud Platform - Amina Lawal & Rasheedat Atinuke Jamiu (DevOps Engineer).",
   },
   {
     time: "11:45 AM",
